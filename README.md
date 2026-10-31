@@ -55,6 +55,7 @@ labs/
 tools/
   make_webui.py, webui/        3장에서 llama-server에 붙이는 웹 채팅 화면
   LOCAL_CODING_AGENT_v2/       11·12장의 로컬 코딩 에이전트(LCA v2.1)
+LICENSE                        MIT License
 ```
 
 이 저장소에는 **모델, llama.cpp 실행 파일, Python 설치 파일이 들어 있지 않습니다.** 아래 준비물을 각 배포처에서 받아 주세요.
@@ -146,3 +147,7 @@ copy C:\llm\models\gemma-4-E2B-it-Q4_K_M.gguf C:\LCA\LOCAL_CODING_AGENT_v2\model
 - 본문의 기술 원리에 대한 참고문헌과 실제 응답의 생성 조건은 [부록 C](textbook/appendices.md)에 있습니다.
 - Gemma는 Google / Google DeepMind가 개발했고, 책에서 쓴 GGUF는 Unsloth가 변환해 배포한 파일입니다. 모델을 받거나 다시 배포할 때는 배포처의 LICENSE와 이용 조건을 확인해 주세요. 개발사와 배포자가 이 책을 승인하거나 응답의 정확성을 보증한 것은 아닙니다.
 - PDF 본문에는 나눔명조·나눔바른고딕(SIL Open Font License 1.1)과 Consolas를 썼고, 쓰인 글자만 PDF에 포함했습니다.
+
+## 라이선스
+
+이 저장소의 교과서 원고·PDF·그림과 실습 도구는 [MIT License](LICENSE)로 공개합니다. 출처와 저작권 표시를 남기면 자유롭게 읽고, 고치고, 다시 배포할 수 있습니다. PDF에 포함된 글꼴과 책에서 쓰는 모델·llama.cpp는 이 라이선스에 포함되지 않으며 각자의 이용 조건을 따릅니다.
