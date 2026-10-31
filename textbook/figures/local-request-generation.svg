@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" role="img" aria-labelledby="title desc">
+<title id="title">한 요청에서 입력 처리와 생성은 어떻게 이어지는가?</title><desc id="desc">대화 템플릿과 토큰 변환 후 입력을 계산하고 토큰을 반복 생성하여 브라우저로 응답을 전달한다.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans CJK KR, sans-serif" fill="#172554">
+<text x="580" y="44" text-anchor="middle" font-size="26">한 요청에서 입력 처리와 생성은 어떻게 이어지는가?</text>
+<rect x="40" y="100" width="300" height="125" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="190.0" y="137.5" text-anchor="middle" font-size="20">요청 메시지</text>
+<text x="190.0" y="169.5" text-anchor="middle" font-size="20">공통 지시 / 질문 / 자료</text>
+<text x="190.0" y="201.5" text-anchor="middle" font-size="20">실제 포함된 내용 사용</text>
+<rect x="430" y="100" width="300" height="125" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="580.0" y="137.5" text-anchor="middle" font-size="20">서버의 입력 구성</text>
+<text x="580.0" y="169.5" text-anchor="middle" font-size="20">대화 템플릿 → 토큰</text>
+<text x="580.0" y="201.5" text-anchor="middle" font-size="20">역할·메시지 경계 반영</text>
+<rect x="820" y="100" width="300" height="125" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="970.0" y="137.5" text-anchor="middle" font-size="20">모델의 입력 계산</text>
+<text x="970.0" y="169.5" text-anchor="middle" font-size="20">학습된 수치 사용</text>
+<text x="970.0" y="201.5" text-anchor="middle" font-size="20">재사용할 계산 결과 준비</text>
+<path d="M340 162 H430" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M730 162 H820" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="580" y="285" text-anchor="middle" font-size="21">위쪽: 첫 토큰을 선택하기 전에도 입력 계산 시간이 필요하다</text>
+<rect x="820" y="345" width="300" height="110" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="970.0" y="391.0" text-anchor="middle" font-size="20">다음 토큰 계산·선택</text>
+<text x="970.0" y="423.0" text-anchor="middle" font-size="20">현재 내용 + 캐시 등 사용</text>
+<rect x="430" y="345" width="300" height="110" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="580.0" y="391.0" text-anchor="middle" font-size="20">종료 토큰 외에는 덧붙임</text>
+<text x="580.0" y="423.0" text-anchor="middle" font-size="20">상한 등 종료 조건 확인</text>
+<rect x="40" y="345" width="300" height="110" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="190.0" y="391.0" text-anchor="middle" font-size="20">텍스트로 응답 전달</text>
+<text x="190.0" y="423.0" text-anchor="middle" font-size="20">UI가 조각을 표시할 수 있음</text>
+<path d="M970 225 V345" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M820 400 H730" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M430 400 H340" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M580 455 V535 H970 V455" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="770" y="520" text-anchor="middle" font-size="20">계속할 때 새 토큰을 포함하여 반복</text>
+<text x="580" y="590" text-anchor="middle" font-size="20">종료 조건이면 중지 · 종료 토큰 / 답 길이 제한 / 오류 등은 구별</text>
+<text x="580" y="630" text-anchor="middle" font-size="20">서버 준비 시간·입력 처리 시간·생성 시간은 다르며, 길이 비율은 실측이 아님</text>
+<text x="580" y="676" text-anchor="middle" font-size="20">설명용 개념도 · 장치 구조와 구현 세부는 단순화 · 실측값 없음</text>
+</g></svg>

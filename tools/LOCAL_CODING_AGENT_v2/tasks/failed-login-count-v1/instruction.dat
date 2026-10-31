@@ -1,0 +1,1 @@
+login_log.py의 count_failed_logins(lines, user)를 수정해 주세요. 지금은 모든 사용자의 로그인 실패를 셉니다. 지정한 user의 실패(FAILED) 줄만 세도록 바꾸세요. 각 줄의 형식은 "시각 결과 user=이름"입니다.

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" role="img" aria-labelledby="title desc">
+<title id="title">브라우저의 답은 어디서 계산되는가?</title><desc id="desc">현재 PC에서 CMD가 서버를 시작하고 서버가 GGUF를 준비해 브라우저 요청에 응답한다.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans CJK KR, sans-serif" fill="#172554">
+<text x="580" y="44" text-anchor="middle" font-size="26">브라우저의 답은 어디서 계산되는가?</text>
+<rect x="18" y="75" width="1124" height="625" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="580" y="110" text-anchor="middle" font-size="22">전체 테두리: 현재 교육생 PC</text>
+<rect x="55" y="155" width="300" height="115" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="205.0" y="187.5" text-anchor="middle" font-size="20">CMD</text>
+<text x="205.0" y="219.5" text-anchor="middle" font-size="20">① 서버 시작 명령 입력</text>
+<text x="205.0" y="251.5" text-anchor="middle" font-size="20">실행·오류 기록 관찰</text>
+<rect x="490" y="155" width="365" height="115" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="672.5" y="187.5" text-anchor="middle" font-size="20">llama-server 프로세스</text>
+<text x="672.5" y="219.5" text-anchor="middle" font-size="20">요청 수신 + 추론 엔진</text>
+<text x="672.5" y="251.5" text-anchor="middle" font-size="20">CPU / RAM · 지원 시 GPU</text>
+<path d="M355 210 H490" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="490" y="355" width="365" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="672.5" y="396.0" text-anchor="middle" font-size="20">SSD의 GGUF 모델 파일</text>
+<text x="672.5" y="428.0" text-anchor="middle" font-size="20">학습된 수치와 메타데이터</text>
+<path d="M670 355 V270" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="555" y="315" text-anchor="middle" font-size="20">② 모델 준비</text>
+<rect x="55" y="500" width="300" height="135" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="205.0" y="542.5" text-anchor="middle" font-size="20">브라우저 · 웹 화면</text>
+<text x="205.0" y="574.5" text-anchor="middle" font-size="20">질문 보내기 / 응답 표시</text>
+<text x="205.0" y="606.5" text-anchor="middle" font-size="20">127.0.0.1:8080</text>
+<path d="M355 540 H415 V245 H490" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="280" y="465" text-anchor="middle" font-size="20">③ 질문 요청</text>
+<path d="M855 220 H990 V580 H355" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="825" y="560" text-anchor="middle" font-size="20">④ 서버 계산 후 응답</text>
+<text x="580" y="675" text-anchor="middle" font-size="20">브라우저 화면 ≠ 모델 자체 · CMD 시작과 브라우저 질문 입력은 다른 동작</text>
+<text x="580" y="736" text-anchor="middle" font-size="20">설명용 개념도 · 장치 구조와 구현 세부는 단순화 · 실측값 없음</text>
+</g></svg>

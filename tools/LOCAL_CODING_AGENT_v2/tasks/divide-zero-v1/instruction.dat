@@ -1,0 +1,1 @@
+arithmetic.py의 divide(a, b)를 수정해 주세요. 분모가 0이면 ValueError를 발생시키고, 0이 아니면 기존 나눗셈을 유지하세요.

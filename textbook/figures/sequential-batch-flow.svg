@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="790" viewBox="0 0 1060 790" role="img" aria-labelledby="title desc">
+<title id="title">열 건을 한 사례씩: 반복·보존·종료의 흐름</title><desc id="desc">전체 입력을 사전 확인한 뒤 사례를 순차 처리한다. 정상 또는 length 마감은 기록 후 다음 사례로, 오류나 취소는 수신분 보존 후 정리로 이어진다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<rect width="1060" height="790" fill="#ffffff"/>
+<g font-family="Noto Sans CJK KR, sans-serif" fill="#172033">
+<text x="40" y="43" font-size="26" font-weight="700">열 건을 한 사례씩: 반복·보존·종료의 흐름</text>
+<rect x="40" y="80" width="630" height="100" rx="12" fill="#eef4fa" stroke="#475569" stroke-width="2"/>
+<text x="58" y="112" font-size="21" font-weight="700">① 기준·설정·서버·전체 입력 토큰 사전 확인</text>
+<text x="58" y="145" font-size="20">공통 SPEC + 해당 사례 / 출력 예약까지 확인</text>
+<path d="M355,180 V215" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="40" y="215" width="630" height="100" rx="12" fill="#eef4fa" stroke="#475569" stroke-width="2"/>
+<text x="58" y="247" font-size="21" font-weight="700">② 다음 한 사례의 요청을 선택·전송</text>
+<text x="58" y="280" font-size="20">V-01 → V-02 → … → V-10 / 이전 답은 넣지 않음</text>
+<path d="M355,315 V350" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="40" y="350" width="630" height="100" rx="12" fill="#eef4fa" stroke="#475569" stroke-width="2"/>
+<text x="58" y="382" font-size="21" font-weight="700">③ 응답 조각 수신·원문 보존</text>
+<text x="58" y="415" font-size="20">실제 수신 문자열과 통신·종료 기록 구별</text>
+<path d="M355,450 V485" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="40" y="485" width="630" height="100" rx="12" fill="#eef4fa" stroke="#475569" stroke-width="2"/>
+<text x="58" y="517" font-size="21" font-weight="700">④ 수신 마감: 원문·종료 이유·실행 상태 저장</text>
+<text x="58" y="550" font-size="20">stop / length(truncated) — 어느 쪽도 업무 승인 아님</text>
+<path d="M40,535 H18 V265 H40" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="65" y="623" font-size="20">남은 사례가 있으면 ②로 반복</text>
+<rect x="740" y="350" width="280" height="130" rx="12" fill="#fff8eb" stroke="#475569" stroke-width="2"/>
+<text x="758" y="382" font-size="21" font-weight="700">오류·취소</text>
+<text x="758" y="415" font-size="20">부분 수신·오류 보존</text>
+<text x="758" y="444" font-size="20">뒤 사례는 미완료</text>
+<text x="758" y="473" font-size="20">자동 재시도 없음</text>
+<path d="M670,400 H740" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M670,130 H880 V350" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="704" y="220" font-size="20">사전 확인 실패</text>
+<text x="704" y="250" font-size="20">또는 취소</text>
+<rect x="180" y="675" width="840" height="83" rx="12" fill="#eef4fa" stroke="#475569" stroke-width="2"/>
+<text x="198" y="707" font-size="21" font-weight="700">⑤ 완료·실패·미완료 정리 / 직접 시작한 서버의 종료 확인</text>
+<path d="M355,585 V675" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="370" y="650" font-size="20">모두 처리했을 때</text>
+<path d="M880,480 V675" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+</g></svg>

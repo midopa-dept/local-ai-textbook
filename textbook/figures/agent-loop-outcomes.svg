@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="760" viewBox="0 0 1060 760" role="img" aria-labelledby="title desc">
+<title id="title">Agent Loop: 계속할지 멈출지 상태와 결과로 판단한다</title><desc id="desc">상태 확인에서 행동 제안과 도구 실행을 거쳐 진행 판단으로 이어진다. 계속만 반복하고 완료·오류·취소·사람 대기를 구별한다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<rect width="1060" height="760" fill="white"/>
+<g font-family="Noto Sans CJK KR, sans-serif" fill="#172033">
+<text x="40" y="43" font-size="25" font-weight="700">Agent Loop: 계속할지 멈출지 상태와 결과로 판단한다</text>
+<rect x="180" y="80" width="600" height="85" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="198" y="112" font-size="21" font-weight="700">① 목표·현재 상태 확인</text>
+<text x="198" y="145" font-size="20">완료·미완료·이전 결과·허용 범위</text>
+<rect x="180" y="205" width="600" height="85" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="198" y="237" font-size="21" font-weight="700">② 모델의 다음 행동 제안</text>
+<text x="198" y="270" font-size="20">도구 요청 또는 최종 응답 제안</text>
+<rect x="180" y="330" width="600" height="85" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="198" y="362" font-size="21" font-weight="700">③ 도구 요청이면 확인·실행·결과 확인</text>
+<rect x="180" y="455" width="600" height="85" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="198" y="487" font-size="21" font-weight="700">④ 상태 갱신·진행 판단</text>
+<text x="198" y="520" font-size="20">실행 결과·시간/횟수 한계·취소·사람 필요</text>
+<path d="M480,165 V205" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M480,290 V330" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M480,415 V455" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M180,495 H100 V120 H180" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="42" y="320" font-size="20">계속</text>
+<rect x="180" y="620" width="195" height="90" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="198" y="652" font-size="21" font-weight="700">완료</text>
+<text x="198" y="685" font-size="20">완료 조건 확인</text>
+<path d="M277,580 V620" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="395" y="620" width="195" height="90" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="413" y="652" font-size="21" font-weight="700">오류</text>
+<text x="413" y="685" font-size="20">원인·영향 확인</text>
+<path d="M492,580 V620" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="610" y="620" width="195" height="90" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="628" y="652" font-size="21" font-weight="700">취소</text>
+<text x="628" y="685" font-size="20">종료 확인 별도</text>
+<path d="M707,580 V620" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="825" y="620" width="195" height="90" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="843" y="652" font-size="21" font-weight="700">사람 대기</text>
+<text x="843" y="685" font-size="20">확인 전 미완료</text>
+<path d="M922,580 V620" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M277,580 H922 M480,540 V580" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="180" y="740" font-size="20">설명용 일반화: 실제 완료·오류·취소 실행 기록이 아니다.</text>
+</g></svg>

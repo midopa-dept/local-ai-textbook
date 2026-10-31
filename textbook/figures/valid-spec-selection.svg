@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="740" viewBox="0 0 1100 740" role="img" aria-labelledby="title desc">
+<title id="title">유효한 기준을 선택하는 과정</title><desc id="desc">출처와 승인 근거, 적용 범위와 시점, 버전과 대체 관계를 확인한다. 불명확하면 확인을 기다리고, 선택 뒤에는 실제 제공 내용을 대조한다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#24354b" stroke-width="1.5"/></marker></defs>
+<rect width="1100" height="740" fill="white"/>
+<g font-family="Noto Sans CJK KR, sans-serif" fill="#152238">
+<text x="35" y="45" font-size="26" font-weight="700">유효한 기준을 선택하는 과정</text>
+<rect x="35" y="90" width="665" height="100" rx="10" fill="#f0f5fb" stroke="#44566b" stroke-width="2"/>
+<text x="53" y="126" font-size="22" font-weight="normal">① 출처·승인 근거</text>
+<text x="53" y="158" font-size="22" font-weight="normal">문서 표제 외에 사용 근거가 확인되는가?</text>
+<rect x="35" y="240" width="665" height="100" rx="10" fill="#f0f5fb" stroke="#44566b" stroke-width="2"/>
+<text x="53" y="276" font-size="22" font-weight="normal">② 적용 범위·시점</text>
+<text x="53" y="308" font-size="22" font-weight="normal">이 대상·업무·판단에 유효한가?</text>
+<rect x="35" y="390" width="665" height="100" rx="10" fill="#f0f5fb" stroke="#44566b" stroke-width="2"/>
+<text x="53" y="426" font-size="22" font-weight="normal">③ 버전·대체 관계</text>
+<text x="53" y="458" font-size="22" font-weight="normal">충돌이 해소되고 사용할 판이 정해졌는가?</text>
+<path d="M368,190 L368,230" fill="none" stroke="#24354b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<path d="M368,340 L368,380" fill="none" stroke="#24354b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<rect x="775" y="240" width="290" height="250" rx="10" fill="#fff2d8" stroke="#44566b" stroke-width="2"/>
+<text x="793" y="276" font-size="22" font-weight="normal">확인 대기</text>
+<text x="793" y="308" font-size="22" font-weight="normal">불명확·충돌이 남으면</text>
+<text x="793" y="340" font-size="22" font-weight="normal">임의로 최신 판을</text>
+<text x="793" y="372" font-size="22" font-weight="normal">선택하지 않는다.</text>
+<text x="793" y="404" font-size="22" font-weight="normal">유효 기준을 확인한다.</text>
+<path d="M700,140 L920,140 L920,230" fill="none" stroke="#24354b" stroke-width="2.3" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+<path d="M700,290 L765,290" fill="none" stroke="#24354b" stroke-width="2.3" marker-end="url(#arrow)" stroke-dasharray="8 5"/>
+<path d="M700,440 L765,440" fill="none" stroke="#24354b" stroke-width="2.3" marker-end="url(#arrow)" stroke-dasharray="8 5"/>
+<text x="705" y="120" font-size="20" font-weight="normal">미확인</text>
+<rect x="35" y="565" width="1030" height="120" rx="10" fill="#ffffff" stroke="#44566b" stroke-width="2"/>
+<text x="53" y="601" font-size="22" font-weight="normal">④ 확인된 기준을 선택·정리하고 실제 제공 내용·버전을 대조한다.</text>
+<text x="53" y="633" font-size="22" font-weight="normal">문서 선택·실제 전달·응답의 기준 적용을 각각 확인한다.</text>
+<text x="53" y="665" font-size="22" font-weight="normal">날짜만으로 권위를 정하지 않는다.</text>
+<path d="M368,490 L368,555" fill="none" stroke="#24354b" stroke-width="2.3" marker-end="url(#arrow)"/>
+</g></svg>

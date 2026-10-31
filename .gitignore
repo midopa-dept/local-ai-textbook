@@ -1,0 +1,26 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+*.gguf
+*.safetensors
+*.bin
+*.pt
+
+# 직접 넣는 실행 파일·모델과 실행 기록 (LCA)
+tools/LOCAL_CODING_AGENT_v2/llama/*
+!tools/LOCAL_CODING_AGENT_v2/llama/PUT_LLAMA_FILES_HERE.dat
+tools/LOCAL_CODING_AGENT_v2/models/*
+!tools/LOCAL_CODING_AGENT_v2/models/PUT_GGUF_HERE.dat
+tools/LOCAL_CODING_AGENT_v2/projects/*
+!tools/LOCAL_CODING_AGENT_v2/projects/PROJECTS_ARE_SAVED_HERE.dat
+tools/LOCAL_CODING_AGENT_v2/results/
+tools/LOCAL_CODING_AGENT_v2/python/
+tools/LOCAL_CODING_AGENT_v2/server.dat
+tools/LOCAL_CODING_AGENT_v2/python_path.dat
+tools/LOCAL_CODING_AGENT_v2/threads.dat
+
+# batch-runner 실행 파일·모델
+labs/batch-runner/runtime/
+labs/batch-runner/models/

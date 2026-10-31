@@ -1,0 +1,13 @@
+{
+  "task_id": "password-policy-v1",
+  "target": "password_policy.py",
+  "test": "test_password_policy.py",
+  "tests": [
+    "test_password_policy.PasswordPolicyTests.test_long_with_digit",
+    "test_password_policy.PasswordPolicyTests.test_long_without_digit",
+    "test_password_policy.PasswordPolicyTests.test_short_with_digit"
+  ],
+  "policy": "safe-subset",
+  "code_rule": "import·파일·네트워크 접근 없이 단순한 Python 함수만 허용한다.",
+  "max_turns": 10
+}

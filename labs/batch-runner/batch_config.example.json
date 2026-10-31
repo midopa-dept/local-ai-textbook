@@ -1,0 +1,10 @@
+{
+  "server_path": "runtime/llama-server.exe",
+  "server_sha256": "교관이 확인한 b11721 실행 파일 SHA-256 64자리",
+  "model_path": "models/교관이준비한소형모델.gguf",
+  "model_sha256": "교관이 확인한 GGUF SHA-256 64자리",
+  "model_id": "training-small-model",
+  "port": 9941,
+  "max_tokens": 384,
+  "output_dir": "outputs"
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc">
+<title id="title">무엇을 바꾸는 비교인가?</title><desc id="desc">Prompt는 지시와 출력 요구를 바꾸고, Context는 필요한 정보와 배치를 바꾸는 데 초점을 둔다. 모두 메시지와 템플릿을 통해 모델 입력으로 구성된다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#24354b" stroke-width="1.5"/></marker></defs>
+<rect width="1100" height="680" fill="white"/>
+<g font-family="Noto Sans CJK KR, sans-serif" fill="#152238">
+<text x="35" y="45" font-size="26" font-weight="700">무엇을 바꾸는 비교인가?</text>
+<text x="35" y="100" font-size="22" font-weight="bold">① Prompt 비교: 지시 설계에 초점</text>
+<rect x="35" y="125" width="500" height="145" rx="10" fill="#f0f5fb" stroke="#44566b" stroke-width="2"/>
+<text x="53" y="161" font-size="22" font-weight="normal">변경: 작업 지시·출력 요구</text>
+<text x="53" y="193" font-size="22" font-weight="normal">유지: V-01 원본·기준일·SPEC</text>
+<text x="53" y="225" font-size="22" font-weight="normal">유지: 모델·실행 설정</text>
+<rect x="575" y="125" width="490" height="145" rx="10" fill="#ffffff" stroke="#44566b" stroke-width="2"/>
+<text x="593" y="161" font-size="22" font-weight="normal">어떤 일을 어떤 항목으로 답할지</text>
+<text x="593" y="193" font-size="22" font-weight="normal">더 명확히 요청한다.</text>
+<text x="593" y="225" font-size="22" font-weight="normal">자료의 사실은 바꾸지 않는다.</text>
+<path d="M535,195 L568,195" fill="none" stroke="#24354b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="35" y="322" font-size="22" font-weight="bold">② Context 비교: 필요한 정보 구성에 초점</text>
+<rect x="35" y="347" width="500" height="145" rx="10" fill="#f0f5fb" stroke="#44566b" stroke-width="2"/>
+<text x="53" y="383" font-size="22" font-weight="normal">변경: 제공 근거·기준·배치</text>
+<text x="53" y="415" font-size="22" font-weight="normal">유지: 작업 지시·출력 요구</text>
+<text x="53" y="447" font-size="22" font-weight="normal">유지: 모델·실행 설정</text>
+<rect x="575" y="347" width="490" height="145" rx="10" fill="#ffffff" stroke="#44566b" stroke-width="2"/>
+<text x="593" y="383" font-size="22" font-weight="normal">무엇을 받았고 무엇이 빠졌는지</text>
+<text x="593" y="415" font-size="22" font-weight="normal">출처·시점과 함께 드러낸다.</text>
+<text x="593" y="447" font-size="22" font-weight="normal">변경 항목별로 구분해 비교한다.</text>
+<path d="M535,420 L568,420" fill="none" stroke="#24354b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<rect x="35" y="550" width="1030" height="90" rx="10" fill="#fff2d8" stroke="#44566b" stroke-width="2"/>
+<text x="53" y="586" font-size="22" font-weight="normal">공통: 메시지·역할·템플릿 → 모델이 처리할 입력</text>
+<text x="53" y="618" font-size="22" font-weight="normal">교육적 초점의 구별이며 별도의 물리 입력 통로가 아니다.</text>
+</g></svg>

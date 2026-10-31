@@ -1,0 +1,8 @@
+{
+  "mode": "examples",
+  "task_id": "failed-login-count-ex1",
+  "target": "login_log.py",
+  "policy": "safe-subset",
+  "code_rule": "import·파일·네트워크 접근 없이 단순한 Python 함수만 허용한다.",
+  "max_turns": 10
+}

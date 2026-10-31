@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="610" viewBox="0 0 1100 610" role="img" aria-labelledby="title desc">
+<title id="title">V-01: 기록의 날짜와 예정일</title><desc id="desc">4월 3일 발견, 6일 완료 보고, 8일 요청 접수와 결과 미접수, 9일 판단 기준일. 12일은 미래 예정이며 실제 결과가 아니다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#24354b" stroke-width="1.5"/></marker></defs>
+<rect width="1100" height="610" fill="white"/>
+<g font-family="Noto Sans CJK KR, sans-serif" fill="#152238">
+<text x="35" y="45" font-size="26" font-weight="700">V-01: 기록의 날짜와 예정일</text>
+<rect x="35" y="95" width="235" height="155" rx="10" fill="#f0f5fb" stroke="#44566b" stroke-width="2"/>
+<text x="53" y="131" font-size="22" font-weight="normal">4월 3일 / 01</text>
+<text x="53" y="163" font-size="22" font-weight="normal">활성 상태 관찰</text>
+<text x="53" y="195" font-size="22" font-weight="normal">문제의 배경</text>
+<rect x="305" y="95" width="235" height="155" rx="10" fill="#f0f5fb" stroke="#44566b" stroke-width="2"/>
+<text x="323" y="131" font-size="22" font-weight="normal">4월 6일 / 02</text>
+<text x="323" y="163" font-size="22" font-weight="normal">비활성화 완료 보고</text>
+<text x="323" y="195" font-size="22" font-weight="normal">통과 결과와 구별</text>
+<rect x="575" y="95" width="250" height="155" rx="10" fill="#f0f5fb" stroke="#44566b" stroke-width="2"/>
+<text x="593" y="131" font-size="22" font-weight="normal">4월 8일 / 03</text>
+<text x="593" y="163" font-size="22" font-weight="normal">재점검 요청 접수</text>
+<text x="593" y="195" font-size="22" font-weight="normal">결과 미접수</text>
+<rect x="860" y="95" width="205" height="155" rx="10" fill="#fff2d8" stroke="#44566b" stroke-width="2"/>
+<text x="878" y="131" font-size="22" font-weight="normal">4월 9일 끝</text>
+<text x="878" y="163" font-size="22" font-weight="normal">판단 기준일</text>
+<text x="878" y="195" font-size="22" font-weight="normal">이 시점의 현황</text>
+<path d="M270,172 L301,172" fill="none" stroke="#24354b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<path d="M540,172 L571,172" fill="none" stroke="#24354b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<path d="M825,172 L856,172" fill="none" stroke="#24354b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<path d="M847,78 L847,525" fill="none" stroke="#44566b" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="35" y="303" font-size="22" font-weight="normal">위: 기준일까지 작성된 세 기록</text>
+<text x="35" y="338" font-size="22" font-weight="normal">아래 점선: 4월 8일 기록 안의 미래 계획</text>
+<rect x="860" y="365" width="205" height="140" rx="10" fill="#ffffff" stroke="#44566b" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="878" y="401" font-size="22" font-weight="normal">4월 12일 예정</text>
+<text x="878" y="433" font-size="22" font-weight="normal">실시·통과 기록</text>
+<text x="878" y="465" font-size="22" font-weight="normal">아님</text>
+<text x="878" y="497" font-size="22" font-weight="normal">미래 계획</text>
+<path d="M700,250 L700,345 L962,345 L962,355" fill="none" stroke="#24354b" stroke-width="2.3" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+<text x="35" y="555" font-size="23" font-weight="normal">작성일을 확인한 뒤 본문의 관찰·보고·예정을 구별한다.</text>
+</g></svg>

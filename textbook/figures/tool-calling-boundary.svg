@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="620" viewBox="0 0 1060 620" role="img" aria-labelledby="title desc">
+<title id="title">Tool Calling: 모델 요청과 실제 실행을 나누어 읽는다</title><desc id="desc">모델의 도구 요청을 실행 시스템이 확인한다. 허용된 도구 실행 결과 또는 거부·오류가 다음 입력으로 돌아간다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<rect width="1060" height="620" fill="white"/>
+<g font-family="Noto Sans CJK KR, sans-serif" fill="#172033">
+<text x="40" y="43" font-size="25" font-weight="700">Tool Calling: 모델 요청과 실제 실행을 나누어 읽는다</text>
+<rect x="40" y="100" width="300" height="140" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="58" y="132" font-size="21" font-weight="700">모델</text>
+<text x="58" y="165" font-size="20">① 작업·도구 설명 입력</text>
+<text x="58" y="194" font-size="20">② 도구 이름·인수 요청</text>
+<rect x="530" y="100" width="490" height="140" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="548" y="132" font-size="21" font-weight="700">실행 시스템</text>
+<text x="548" y="165" font-size="20">③ 도구·인수·범위·권한 확인</text>
+<text x="548" y="194" font-size="20">요청 생성과 실행 허용은 별개</text>
+<path d="M340,170 H530" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="365" y="148" font-size="20">호출 요청 →</text>
+<rect x="530" y="330" width="490" height="115" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="548" y="362" font-size="21" font-weight="700">허용된 도구 실행</text>
+<text x="548" y="395" font-size="20">④ 실제 읽기·계산 등 / ⑤ 결과·오류</text>
+<path d="M775,240 V330" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="793" y="290" font-size="20">허용 시</text>
+<rect x="40" y="330" width="300" height="115" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="58" y="362" font-size="21" font-weight="700">모델의 다음 출력</text>
+<text x="58" y="395" font-size="20">⑥ 결과 재입력</text>
+<text x="58" y="424" font-size="20">⑦ 추가 요청 또는 답변</text>
+<path d="M530,390 H340" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="359" y="370" font-size="20">실행 결과 ←</text>
+<path d="M530,215 H500 V420 H340" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+<text x="363" y="281" font-size="20">거부·오류도</text>
+<text x="363" y="307" font-size="20">전달 가능</text>
+<text x="40" y="515" font-size="20">모델의 발화 ≠ 실제 외부 행동의 증거</text>
+<text x="40" y="555" font-size="20">설명용 개념도: 실제 특정 제품의 내부 구현·성공 로그가 아니다.</text>
+</g></svg>

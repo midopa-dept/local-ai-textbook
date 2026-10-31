@@ -1,0 +1,2 @@
+# 줄바꿈을 바꾸지 않는다: LCA는 MANIFEST.sha256으로, batch-runner는 SPEC·cases 해시로 파일을 확인한다
+* -text

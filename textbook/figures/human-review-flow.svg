@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1490" viewBox="0 0 1220 1490" role="img" aria-labelledby="title desc"><title id="title">AI 응답의 사용 판단과 업무 후속 조치</title><desc id="desc">세 층위: 실행 상태, 업무 상태, 사람의 응답 사용 결정. 실행·입력을 확인하고 원본의 상태 또는 부족·충돌을 판단한다. 응답이 목적에 맞으면 수용하며 자료로 보완 가능하면 수정한다. 그 외에는 응답 근거 확인 또는 실행 조건 확인과 다시 요청을 검토한다. 수용한 응답에도 부족한 업무 원본 확보 등 후속 조치가 필요할 수 있다. 최종 업무 승인은 별도다.</desc><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#334155"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><g font-family="Noto Sans CJK KR, sans-serif" fill="#172554">
+<text x="610" y="40" font-size="28" text-anchor="middle">응답 사용 판단과 업무 후속 조치를 나누기</text>
+<rect x="290" y="65" width="640" height="66" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="610.0" y="105.0" font-size="22" text-anchor="middle">당시 SPEC · 원본/기준일 · AI 원문 · 실행 기록</text>
+<path d="M610 131 V155" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M610 155.0 L885.0 222 L610 289.0 L335.0 222 Z" fill="#fef3c7" stroke="#475569" stroke-width="2"/>
+<text x="610" y="214" font-size="22" text-anchor="middle">① 실행: 입력이 맞고</text>
+<text x="610" y="243" font-size="22" text-anchor="middle">검토할 응답이 완전한가?</text>
+<path d="M885 222 H950" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="915" y="197" font-size="22" text-anchor="middle">아니요</text>
+<rect x="950" y="160" width="250" height="130" rx="12" fill="#fff7ed" stroke="#475569" stroke-width="2"/>
+<text x="1075.0" y="205.0" font-size="22" text-anchor="middle">입력·버전·상한 확인</text>
+<text x="1075.0" y="232.0" font-size="22" text-anchor="middle">필요하면 새로 다시 요청</text>
+<text x="1075.0" y="259.0" font-size="22" text-anchor="middle">또는 사람이 재판단</text>
+<path d="M610 289 V325" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="635" y="315" font-size="22" text-anchor="middle">예</text>
+<path d="M610 325.0 L885.0 390 L610 455.0 L335.0 390 Z" fill="#fef3c7" stroke="#475569" stroke-width="2"/>
+<text x="610" y="382" font-size="22" text-anchor="middle">② 업무: 상태를 정할</text>
+<text x="610" y="411" font-size="22" text-anchor="middle">근거가 충분하고 일치하는가?</text>
+<path d="M335 390 H170 V470" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="270" y="375" font-size="22" text-anchor="middle">예</text>
+<rect x="35" y="470" width="330" height="85" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="200.0" y="504.5" font-size="22" text-anchor="middle">원본·규칙으로 상태 제안</text>
+<text x="200.0" y="534.5" font-size="22" text-anchor="middle">보고·예정·검증·기준일 대조</text>
+<path d="M885 390 H1040 V470" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="940" y="375" font-size="22" text-anchor="middle">아니요</text>
+<rect x="865" y="470" width="330" height="85" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="1030.0" y="504.5" font-size="22" text-anchor="middle">업무 상태: 확인필요</text>
+<text x="1030.0" y="534.5" font-size="22" text-anchor="middle">부족·충돌과 확인할 근거 명시</text>
+<path d="M200 555 V590 H1030 V555" fill="none" stroke="#334155" stroke-width="2.5"/>
+<path d="M610 590 V625" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M610 625.0 L935.0 705 L610 785.0 L285.0 705 Z" fill="#fef3c7" stroke="#475569" stroke-width="2"/>
+<text x="610" y="682" font-size="22" text-anchor="middle">③ 응답: 상태·근거 해석·추가 확인이</text>
+<text x="610" y="711" font-size="22" text-anchor="middle">해당 목적에 충분히 부합하는가?</text>
+<text x="610" y="740" font-size="22" text-anchor="middle">불확실성을 정확히 밝힌 초안도 검토</text>
+<path d="M285 705 H160 V805" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="235" y="690" font-size="22" text-anchor="middle">예</text>
+<rect x="35" y="805" width="260" height="100" rx="12" fill="#ecfdf5" stroke="#475569" stroke-width="2"/>
+<text x="165.0" y="847.5" font-size="22" text-anchor="middle">수용</text>
+<text x="165.0" y="876.5" font-size="22" text-anchor="middle">대상·시점·사용 범위 명시</text>
+<path d="M610 785 V820" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="655" y="810" font-size="22" text-anchor="middle">아니요</text>
+<path d="M610 820.0 L895.0 900 L610 980.0 L325.0 900 Z" fill="#fef3c7" stroke="#475569" stroke-width="2"/>
+<text x="610" y="877" font-size="22" text-anchor="middle">④ 사람: 현재 자료·기준으로</text>
+<text x="610" y="906" font-size="22" text-anchor="middle">오류·누락을 특정하고</text>
+<text x="610" y="935" font-size="22" text-anchor="middle">보완할 수 있는가?</text>
+<path d="M325 900 H315 V1015 H230 V1040" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="292" y="965" font-size="22" text-anchor="middle">예</text>
+<rect x="35" y="1040" width="390" height="105" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="230.0" y="1085.0" font-size="22" text-anchor="middle">수정</text>
+<text x="230.0" y="1114.0" font-size="22" text-anchor="middle">원문 보존 · 별도 보완 결과와 이유</text>
+<path d="M895 900 H1040 V1040" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="1000" y="920" font-size="22" text-anchor="middle">아니요</text>
+<rect x="790" y="1040" width="410" height="105" rx="12" fill="#fff7ed" stroke="#475569" stroke-width="2"/>
+<text x="995.0" y="1085.0" font-size="22" text-anchor="middle">추가 확인</text>
+<text x="995.0" y="1114.0" font-size="22" text-anchor="middle">응답의 미확인 근거·신뢰성 확인</text>
+<text x="610" y="1185" font-size="22" text-anchor="middle">추가 확인·다시 요청 뒤에는 원본과 응답을 다시 대조한다.</text>
+<rect x="55" y="1210" width="1110" height="145" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="610" y="1247" font-size="24" text-anchor="middle">별도 질문: 실제 업무에서 무엇을 더 해야 하는가?</text>
+<text x="610" y="1288" font-size="22" text-anchor="middle">부족한 원본 확보 · 충돌 기록 확인 · 후속 작업/검증 등</text>
+<text x="610" y="1324" font-size="22" text-anchor="middle">수용 · 수정 · 추가 확인/다시 요청 중 어느 결정과도 함께 필요할 수 있다.</text>
+<text x="610" y="1400" font-size="24" text-anchor="middle">사람의 응답 사용 결정 ≠ 최종 업무 승인</text>
+<text x="610" y="1450" font-size="22" text-anchor="middle">개념도 · 부족함을 정확히 밝힌 응답은 수용하면서 업무상 원본 확보를 이어갈 수 있다.</text>
+</g></svg>

@@ -1,0 +1,4 @@
+이 폴더에 llama.cpp Windows 빌드 zip을 푼 내용 전부를 넣습니다.
+(llama-server.exe, llama*.dll, ggml*.dll, libomp.dll, mtmd.dll ...)
+GPU 컴퓨터는 CUDA 빌드와 짝이 맞는 cudart DLL도 함께 넣습니다.
+자세한 절차: README.md 2절

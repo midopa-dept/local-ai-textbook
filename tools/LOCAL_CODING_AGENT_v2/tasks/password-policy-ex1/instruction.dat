@@ -1,0 +1,1 @@
+password_policy.py의 is_strong_password(password)를 수정해 주세요. 길이가 12자 이상이고 숫자를 하나 이상 포함할 때만 True를 반환하고, 그 밖에는 False를 반환하세요.

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1050" viewBox="0 0 1220 1050" role="img" aria-labelledby="title desc">
+<title id="title">학습과 토큰 생성의 계산 흐름</title><desc id="desc">학습은 예측에서 손실을 계산하고 역전파로 기울기를 구해 최적화로 값을 갱신한다. 추론은 텍스트를 토큰 번호, 임베딩, 여러 Transformer 층, 다음 토큰 점수와 확률로 바꾸고 토큰을 선택해 반복한다. 종료 기록과 내용 완성은 별도 확인한다.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#334155"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK KR, sans-serif" fill="#172554">
+<text x="610" y="45" text-anchor="middle" font-size="26">학습: 예측에서 손실·기울기를 구하고 모델 값을 갱신한다</text>
+<rect x="30" y="80" width="245" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="152.5" y="123.0" text-anchor="middle" font-size="20">학습 텍스트</text>
+<text x="152.5" y="153.0" text-anchor="middle" font-size="20">앞부분 / 실제 다음 토큰</text>
+<rect x="330" y="80" width="245" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="452.5" y="123.0" text-anchor="middle" font-size="20">모델 예측 → 손실</text>
+<text x="452.5" y="153.0" text-anchor="middle" font-size="20">학습 목표와 차이 계산</text>
+<rect x="630" y="80" width="245" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="752.5" y="123.0" text-anchor="middle" font-size="20">역전파</text>
+<text x="752.5" y="153.0" text-anchor="middle" font-size="20">각 매개변수의 기울기</text>
+<rect x="930" y="80" width="260" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="1060.0" y="123.0" text-anchor="middle" font-size="20">최적화 알고리즘</text>
+<text x="1060.0" y="153.0" text-anchor="middle" font-size="20">기울기로 매개변수 갱신</text>
+<path d="M275 130 H330" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M575 130 H630" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M875 130 H930" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1060 180 V235 H450 V180" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="730" y="223" text-anchor="middle" font-size="20">여러 학습 묶음에 반복</text>
+<text x="610" y="310" text-anchor="middle" font-size="26">추론: 준비된 모델 값과 현재 입력으로 생성한다</text>
+<rect x="30" y="350" width="340" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="200.0" y="393.0" text-anchor="middle" font-size="20">텍스트와 대화 역할</text>
+<text x="200.0" y="423.0" text-anchor="middle" font-size="20">템플릿 구성 → 토큰 번호</text>
+<rect x="440" y="350" width="340" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="610.0" y="393.0" text-anchor="middle" font-size="20">임베딩</text>
+<text x="610.0" y="423.0" text-anchor="middle" font-size="20">번호에 대응하는 학습된 벡터</text>
+<rect x="850" y="350" width="340" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="1020.0" y="393.0" text-anchor="middle" font-size="20">Transformer의 여러 층</text>
+<text x="1020.0" y="423.0" text-anchor="middle" font-size="20">어텐션 등으로 문맥 표현 갱신</text>
+<path d="M370 400 H440" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M780 400 H850" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="1000" y="490" text-anchor="end" font-size="20">위치 정보·뒤 토큰 가리기</text>
+<path d="M1020 450 V535" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="850" y="535" width="340" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="1020.0" y="578.0" text-anchor="middle" font-size="20">다음 토큰 점수·확률</text>
+<text x="1020.0" y="608.0" text-anchor="middle" font-size="20">마지막 위치의 표현 사용</text>
+<rect x="440" y="535" width="340" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="610.0" y="578.0" text-anchor="middle" font-size="20">토큰 하나 선택</text>
+<text x="610.0" y="608.0" text-anchor="middle" font-size="20">샘플링 등 요청 조건 적용</text>
+<rect x="30" y="535" width="340" height="100" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="200.0" y="578.0" text-anchor="middle" font-size="20">종료 토큰/정지 조건이면 종료</text>
+<text x="200.0" y="608.0" text-anchor="middle" font-size="20">그 외에는 토큰을 덧붙임</text>
+<path d="M850 585 H780" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M440 585 H370" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M200 635 V710 H1205 V400 H1190" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="610" y="694" text-anchor="middle" font-size="20">상한 등 종료 조건에 도달하지 않았으면 새 토큰을 포함해 다시 계산</text>
+<text x="610" y="755" text-anchor="middle" font-size="21">답 길이 제한에 닿으면 중지 · 원문과 종료 기록을 함께 확인</text>
+<rect x="60" y="810" width="1100" height="105" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="610.0" y="855.5" text-anchor="middle" font-size="20">입력·템플릿·생성(생성되는 thinking 포함)은 문맥 예산을 차지한다.</text>
+<text x="610.0" y="885.5" text-anchor="middle" font-size="20">일반 채팅 추론에서 모델 가중치를 갱신하는 것은 아니다.</text>
+<text x="610" y="965" text-anchor="middle" font-size="24">토큰 선택 확률 ≠ 사실의 참일 확률 · 종료 ≠ 필수 내용 완성</text>
+<text x="610" y="1015" text-anchor="middle" font-size="20">개념도 · 실제 관측값 없음 · 모델·엔진의 상세 구현은 단순화함</text>
+</g></svg>

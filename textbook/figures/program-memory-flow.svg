@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="560" viewBox="0 0 1160 560" role="img" aria-labelledby="title desc">
+<title id="title">파일이 있어도 왜 실행 메모리가 필요한가?</title><desc id="desc">저장장치에서 프로그램과 입력을 준비하고 RAM과 CPU가 처리한 결과를 화면과 파일에 출력한다.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans CJK KR, sans-serif" fill="#172554">
+<text x="580" y="44" text-anchor="middle" font-size="26">파일이 있어도 왜 실행 메모리가 필요한가?</text>
+<rect x="30" y="90" width="300" height="170" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="180.0" y="150.0" text-anchor="middle" font-size="20">SSD · 저장장치</text>
+<text x="180.0" y="182.0" text-anchor="middle" font-size="20">프로그램 파일 / 입력 파일</text>
+<text x="180.0" y="214.0" text-anchor="middle" font-size="20">전원이 꺼져도 파일 보관</text>
+<rect x="440" y="90" width="320" height="170" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="600.0" y="150.0" text-anchor="middle" font-size="20">RAM · 실행 중 작업 공간</text>
+<text x="600.0" y="182.0" text-anchor="middle" font-size="20">실행 코드 / 현재 행 / 기준 날짜</text>
+<text x="600.0" y="214.0" text-anchor="middle" font-size="20">계산 중인 결과 목록</text>
+<rect x="865" y="90" width="265" height="170" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="997.5" y="150.0" text-anchor="middle" font-size="20">CPU</text>
+<text x="997.5" y="182.0" text-anchor="middle" font-size="20">명령 실행</text>
+<text x="997.5" y="214.0" text-anchor="middle" font-size="20">날짜 비교 / 다음 동작 선택</text>
+<path d="M330 150 H440" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="385" y="120" text-anchor="middle" font-size="20">① 읽기</text>
+<path d="M760 150 H865" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M865 220 H760" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="810" y="120" text-anchor="middle" font-size="20">② 처리</text>
+<rect x="440" y="375" width="320" height="110" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="600.0" y="421.0" text-anchor="middle" font-size="20">화면 출력</text>
+<text x="600.0" y="453.0" text-anchor="middle" font-size="20">③ 결과 표시</text>
+<rect x="30" y="375" width="300" height="110" rx="12" fill="#eff6ff" stroke="#475569" stroke-width="2"/>
+<text x="180.0" y="421.0" text-anchor="middle" font-size="20">SSD · 결과 파일</text>
+<text x="180.0" y="453.0" text-anchor="middle" font-size="20">④ 저장 성공 시 보존</text>
+<path d="M600 260 V375" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M490 260 V310 H180 V375" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="260" y="335" text-anchor="middle" font-size="20">결과 파일로 쓰기</text>
+<rect x="840" y="365" width="290" height="130" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="985.0" y="405.0" text-anchor="middle" font-size="20">표시와 저장은 별개</text>
+<text x="985.0" y="437.0" text-anchor="middle" font-size="20">저장 오류가 나면</text>
+<text x="985.0" y="469.0" text-anchor="middle" font-size="20">파일 보존은 미확인</text>
+<text x="580" y="536" text-anchor="middle" font-size="20">설명용 개념도 · 장치 구조와 구현 세부는 단순화 · 실측값 없음</text>
+</g></svg>

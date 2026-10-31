@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="600" viewBox="0 0 1060 600" role="img" aria-labelledby="title desc">
+<title id="title">브라우저와 Python: 요청하는 쪽은 달라도 서버는 연결할 수 있다</title><desc id="desc">브라우저는 사람의 입력으로, Python은 코드 순서로 요청한다. 서버 엔진이 불러온 모델을 실행한다. 실제 두 운영의 포트와 설정은 다르다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<rect width="1060" height="600" fill="#ffffff"/>
+<g font-family="Noto Sans CJK KR, sans-serif" fill="#172033">
+<text x="40" y="43" font-size="26" font-weight="700">브라우저와 Python: 요청하는 쪽은 달라도 서버는 연결할 수 있다</text>
+<rect x="40" y="100" width="380" height="125" rx="12" fill="#eef4fa" stroke="#475569" stroke-width="2"/>
+<text x="58" y="132" font-size="21" font-weight="700">브라우저 웹 화면 — 클라이언트</text>
+<text x="58" y="165" font-size="20">사람이 질문 입력·보내기</text>
+<text x="58" y="194" font-size="20">화면에서 응답 읽기</text>
+<rect x="40" y="290" width="380" height="125" rx="12" fill="#eef4fa" stroke="#475569" stroke-width="2"/>
+<text x="58" y="322" font-size="21" font-weight="700">Python — 클라이언트</text>
+<text x="58" y="355" font-size="20">코드가 사례 선택·요청 반복</text>
+<text x="58" y="384" font-size="20">응답 원문·실행 기록 저장</text>
+<rect x="640" y="160" width="380" height="230" rx="12" fill="#eef4fa" stroke="#475569" stroke-width="2"/>
+<text x="658" y="192" font-size="21" font-weight="700">로컬 AI 서버 — llama-server</text>
+<text x="658" y="225" font-size="20">요청 처리·채팅 템플릿 적용</text>
+<text x="658" y="254" font-size="20">불러온 모델로 응답 생성</text>
+<text x="658" y="283" font-size="20">GGUF: 학습된 매개변수 등</text>
+<text x="658" y="312" font-size="20">모델의 계산과 반복 제어 구별</text>
+<path d="M420,135 H590 V205 H640" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="452" y="125" font-size="20">요청 →</text>
+<path d="M640,248 H565 V198 H420" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="450" y="234" font-size="20">← 응답</text>
+<path d="M420,323 H580 V300 H640" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="452" y="306" font-size="20">요청 →</text>
+<path d="M640,355 H565 V390 H420" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="450" y="424" font-size="20">← 응답</text>
+<rect x="40" y="475" width="980" height="92" rx="12" fill="#eef4fa" stroke="#475569" stroke-width="2"/>
+<text x="58" y="507" font-size="21" font-weight="700">실제 운영 조건은 별도 확인</text>
+<text x="58" y="539" font-size="20">웹 화면 시험 8080 / 배치 기본 9941·4K·단일 슬롯. 동시 실행·설정 동일성을 뜻하지 않는다.</text>
+</g></svg>

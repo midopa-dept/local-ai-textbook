@@ -1,0 +1,12 @@
+{
+  "task_id": "divide-zero-v1",
+  "target": "arithmetic.py",
+  "test": "test_arithmetic.py",
+  "tests": [
+    "test_arithmetic.DivideTests.test_normal_division",
+    "test_arithmetic.DivideTests.test_zero_denominator"
+  ],
+  "policy": "divide-v1",
+  "code_rule": "한 개의 단순 divide(a,b) 함수만 허용한다.",
+  "max_turns": 10
+}

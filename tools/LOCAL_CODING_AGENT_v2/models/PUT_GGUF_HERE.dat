@@ -1,0 +1,3 @@
+이 폴더에 GGUF 모델 파일을 넣습니다. (예: gemma-4-E2B-it-Q4_K_M.gguf)
+여기 있는 .gguf 파일이 시작할 때 목록으로 나옵니다. (mmproj 파일은 제외)
+자세한 절차: README.md 2절
